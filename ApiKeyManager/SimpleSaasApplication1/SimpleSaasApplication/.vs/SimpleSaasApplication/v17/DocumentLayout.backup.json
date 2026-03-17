@@ -1,0 +1,913 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Projects\\SimpleSaasApplication1\\webApi\\Controllers\\AuthController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Projects\\DotNetCore\\DotNetCore\\Migrations\\20260317033207_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Projects\\DotNetCore\\DotNetCore\\Migrations\\20260317032916_five.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Projects\\DotNetCore\\DotNetCore\\Migrations\\20260317032721_seventh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Projects\\DotNetCore\\DotNetCore\\Migrations\\20260317032006_forth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Projects\\DotNetCore\\DotNetCore\\Migrations\\20260317031848_six.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|d:\\projects\\simplesaasapplication1\\simplesaasapplication\\controllers\\apikeyscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|solutionrelative:controllers\\apikeyscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Jan-2026 Projects\\DotNetCore\\DotNetCore\\ApplicationDBContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Projects\\DotNetCore\\DotNetCore\\Migrations\\20260317031458_six.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Projects\\DotNetCore\\DotNetCore\\Migrations\\20260317031231_fifth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|d:\\projects\\simplesaasapplication1\\simplesaasapplication\\views\\apikeys\\validate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|solutionrelative:views\\apikeys\\validate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Projects\\DotNetCore\\DotNetCore\\Migrations\\20260317023139_forth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|d:\\projects\\simplesaasapplication1\\simplesaasapplication\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|d:\\projects\\simplesaasapplication1\\simplesaasapplication\\views\\apikeys\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|solutionrelative:views\\apikeys\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|d:\\projects\\simplesaasapplication1\\simplesaasapplication\\controllers\\applicationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|solutionrelative:controllers\\applicationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|d:\\projects\\simplesaasapplication1\\simplesaasapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|d:\\projects\\simplesaasapplication1\\simplesaasapplication\\views\\apikeys\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|solutionrelative:views\\apikeys\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Jan-2026 Projects\\SimpleSaasApplication\\webApi\\Controllers\\AuthController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|d:\\projects\\simplesaasapplication1\\simplesaasapplication\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|d:\\projects\\simplesaasapplication1\\simplesaasapplication\\services\\applicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|solutionrelative:services\\applicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Jan-2026 Projects\\DotNetCore\\DotNetCore\\Apikey.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Projects\\DotNetCore\\DotNetCore\\Migrations\\20260316135014_third.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|d:\\projects\\simplesaasapplication1\\simplesaasapplication\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|solutionrelative:views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|d:\\projects\\simplesaasapplication1\\simplesaasapplication\\views\\login\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|solutionrelative:views\\login\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|d:\\projects\\simplesaasapplication1\\simplesaasapplication\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|solutionrelative:views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|d:\\projects\\simplesaasapplication1\\simplesaasapplication\\views\\application\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|solutionrelative:views\\application\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|d:\\projects\\simplesaasapplication1\\simplesaasapplication\\interfaces\\iapplicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|solutionrelative:interfaces\\iapplicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|d:\\projects\\simplesaasapplication1\\simplesaasapplication\\views\\application\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|solutionrelative:views\\application\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|d:\\projects\\simplesaasapplication1\\simplesaasapplication\\views\\application\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|solutionrelative:views\\application\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|d:\\projects\\simplesaasapplication1\\simplesaasapplication\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|solutionrelative:controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|d:\\projects\\simplesaasapplication1\\simplesaasapplication\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|d:\\projects\\simplesaasapplication1\\simplesaasapplication\\views\\application\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|solutionrelative:views\\application\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|d:\\projects\\simplesaasapplication1\\simplesaasapplication\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|d:\\projects\\simplesaasapplication1\\simplesaasapplication\\views\\shared\\_header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|solutionrelative:views\\shared\\_header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|d:\\projects\\simplesaasapplication1\\simplesaasapplication\\views\\home\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|solutionrelative:views\\home\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|d:\\projects\\simplesaasapplication1\\simplesaasapplication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1400A6CD-55B9-4504-8520-A288097F2C8B}|SimpleSaasApplication.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Jan-2026 Projects\\SimpleSaasApplication\\webApi\\Repository\\IApplicationService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Jan-2026 Projects\\SimpleSaasApplication\\webApi\\Services\\ApplicationService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Jan-2026 Projects\\DotNetCore\\DotNetCore\\Application.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Jan-2026 Projects\\DotNetCore\\DotNetCore\\ViewModel\\RegisterViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Jan-2026 Projects\\SimpleSaasApplication\\webApi\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Jan-2026 Projects\\DotNetCore\\DotNetCore\\ViewModel\\LoginViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Jan-2026 Projects\\SimpleSaasApplication\\webApi\\Services\\JwtServices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Jan-2026 Projects\\SimpleSaasApplication\\webApi\\webApi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Jan-2026 Projects\\SimpleSaasApplication\\webApi\\Controllers\\UserController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Jan-2026 Projects\\DotNetCore\\DotNetCore\\Migrations\\20260315045638_second.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Jan-2026 Projects\\SimpleSaasApplication\\webApi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Jan-2026 Projects\\SimpleSaasApplication\\webApi\\Repository\\IJwtServices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Jan-2026 Projects\\SimpleSaasApplication\\webApi\\WeatherForecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Jan-2026 Projects\\DotNetCore\\DotNetCore\\Migrations\\20260312075341_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Jan-2026 Projects\\DotNetCore\\DotNetCore\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Projects\\DotNetCore\\DotNetCore\\Application.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Projects\\SimpleSaasApplication1\\webApi\\Controllers\\ApiKeyValidationController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Projects\\DotNetCore\\DotNetCore\\ValidateApiKeyResponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Projects\\DotNetCore\\DotNetCore\\ValidateApiKeyRequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Projects\\SimpleSaasApplication1\\webApi\\Controllers\\ApikeyController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Projects\\SimpleSaasApplication1\\webApi\\Repository\\IApikeyRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Projects\\SimpleSaasApplication1\\webApi\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Projects\\SimpleSaasApplication1\\webApi\\Services\\ApiKeyRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Projects\\DotNetCore\\DotNetCore\\Apikey.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Projects\\DotNetCore\\DotNetCore\\ApplicationDBContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 298,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c9c0ae26-aa77-11d2-b3f0-0000f87570ee}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Projects\\SimpleSaasApplication1\\webApi\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Projects\\SimpleSaasApplication1\\webApi\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBsAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:35:33.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20260317033207_first.cs",
+              "DocumentMoniker": "C:\\Projects\\DotNetCore\\DotNetCore\\Migrations\\20260317033207_first.cs",
+              "ToolTip": "C:\\Projects\\DotNetCore\\DotNetCore\\Migrations\\20260317033207_first.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:32:07.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20260317032916_five.cs",
+              "DocumentMoniker": "C:\\Projects\\DotNetCore\\DotNetCore\\Migrations\\20260317032916_five.cs",
+              "ToolTip": "C:\\Projects\\DotNetCore\\DotNetCore\\Migrations\\20260317032916_five.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:29:16.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Application.cs",
+              "DocumentMoniker": "C:\\Projects\\DotNetCore\\DotNetCore\\Application.cs",
+              "ToolTip": "C:\\Projects\\DotNetCore\\DotNetCore\\Application.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAxwA0AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:28:35.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20260317032721_seventh.cs",
+              "DocumentMoniker": "C:\\Projects\\DotNetCore\\DotNetCore\\Migrations\\20260317032721_seventh.cs",
+              "ToolTip": "C:\\Projects\\DotNetCore\\DotNetCore\\Migrations\\20260317032721_seventh.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:27:21.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20260317032006_forth.cs",
+              "DocumentMoniker": "C:\\Projects\\DotNetCore\\DotNetCore\\Migrations\\20260317032006_forth.cs",
+              "ToolTip": "C:\\Projects\\DotNetCore\\DotNetCore\\Migrations\\20260317032006_forth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:20:06.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20260317031848_six.cs",
+              "DocumentMoniker": "C:\\Projects\\DotNetCore\\DotNetCore\\Migrations\\20260317031848_six.cs",
+              "ToolTip": "C:\\Projects\\DotNetCore\\DotNetCore\\Migrations\\20260317031848_six.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:18:48.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20260317031458_six.cs",
+              "DocumentMoniker": "C:\\Projects\\DotNetCore\\DotNetCore\\Migrations\\20260317031458_six.cs",
+              "ToolTip": "C:\\Projects\\DotNetCore\\DotNetCore\\Migrations\\20260317031458_six.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:14:58.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20260317031231_fifth.cs",
+              "DocumentMoniker": "C:\\Projects\\DotNetCore\\DotNetCore\\Migrations\\20260317031231_fifth.cs",
+              "ToolTip": "C:\\Projects\\DotNetCore\\DotNetCore\\Migrations\\20260317031231_fifth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:12:31.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Validate.cshtml",
+              "DocumentMoniker": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Views\\Apikeys\\Validate.cshtml",
+              "RelativeDocumentMoniker": "Views\\Apikeys\\Validate.cshtml",
+              "ToolTip": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Views\\Apikeys\\Validate.cshtml",
+              "RelativeToolTip": "Views\\Apikeys\\Validate.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-17T02:33:34.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20260317023139_forth.cs",
+              "DocumentMoniker": "C:\\Projects\\DotNetCore\\DotNetCore\\Migrations\\20260317023139_forth.cs",
+              "ToolTip": "C:\\Projects\\DotNetCore\\DotNetCore\\Migrations\\20260317023139_forth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T02:31:39.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "ApiKeyValidationController.cs",
+              "DocumentMoniker": "C:\\Projects\\SimpleSaasApplication1\\webApi\\Controllers\\ApiKeyValidationController.cs",
+              "ToolTip": "C:\\Projects\\SimpleSaasApplication1\\webApi\\Controllers\\ApiKeyValidationController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBQAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T02:19:17.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "ValidateApiKeyResponse.cs",
+              "DocumentMoniker": "C:\\Projects\\DotNetCore\\DotNetCore\\ValidateApiKeyResponse.cs",
+              "ToolTip": "C:\\Projects\\DotNetCore\\DotNetCore\\ValidateApiKeyResponse.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAswA0AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T02:17:29.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ValidateApiKeyRequest.cs",
+              "DocumentMoniker": "C:\\Projects\\DotNetCore\\DotNetCore\\ValidateApiKeyRequest.cs",
+              "ToolTip": "C:\\Projects\\DotNetCore\\DotNetCore\\ValidateApiKeyRequest.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA7wA0AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T02:16:48.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApikeysController.cs",
+              "DocumentMoniker": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Controllers\\ApikeysController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ApikeysController.cs",
+              "ToolTip": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Controllers\\ApikeysController.cs",
+              "RelativeToolTip": "Controllers\\ApikeysController.cs",
+              "ViewState": "AgIAAMgAAAAAAAAAAAAtwMwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T17:31:55.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Views\\Apikeys\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Apikeys\\Create.cshtml",
+              "ToolTip": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Views\\Apikeys\\Create.cshtml",
+              "RelativeToolTip": "Views\\Apikeys\\Create.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-16T16:04:05.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ApplicationController.cs",
+              "DocumentMoniker": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Controllers\\ApplicationController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ApplicationController.cs",
+              "ToolTip": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Controllers\\ApplicationController.cs",
+              "RelativeToolTip": "Controllers\\ApplicationController.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAAAHwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T15:56:28.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ApikeyController.cs",
+              "DocumentMoniker": "C:\\Projects\\SimpleSaasApplication1\\webApi\\Controllers\\ApikeyController.cs",
+              "ToolTip": "C:\\Projects\\SimpleSaasApplication1\\webApi\\Controllers\\ApikeyController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAiwAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T15:46:05.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "IApikeyRepository.cs",
+              "DocumentMoniker": "C:\\Projects\\SimpleSaasApplication1\\webApi\\Repository\\IApikeyRepository.cs",
+              "ToolTip": "C:\\Projects\\SimpleSaasApplication1\\webApi\\Repository\\IApikeyRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAawA8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T13:11:18.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Projects\\SimpleSaasApplication1\\webApi\\Program.cs",
+              "ToolTip": "C:\\Projects\\SimpleSaasApplication1\\webApi\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T13:54:22.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "ApiKeyRepository.cs",
+              "DocumentMoniker": "C:\\Projects\\SimpleSaasApplication1\\webApi\\Services\\ApiKeyRepository.cs",
+              "ToolTip": "C:\\Projects\\SimpleSaasApplication1\\webApi\\Services\\ApiKeyRepository.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAApwE4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T13:11:59.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACIAAABzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T04:17:44.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Apikey.cs",
+              "DocumentMoniker": "C:\\Projects\\DotNetCore\\DotNetCore\\Apikey.cs",
+              "ToolTip": "C:\\Projects\\DotNetCore\\DotNetCore\\Apikey.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAADwvw4AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T13:57:47.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAQwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T04:26:01.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Register.cshtml",
+              "ToolTip": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAuwCAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-16T11:19:13.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ApplicationService.cs",
+              "DocumentMoniker": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Services\\ApplicationService.cs",
+              "RelativeDocumentMoniker": "Services\\ApplicationService.cs",
+              "ToolTip": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Services\\ApplicationService.cs",
+              "RelativeToolTip": "Services\\ApplicationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T07:46:33.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Apikey.cs",
+              "DocumentMoniker": "E:\\Jan-2026 Projects\\DotNetCore\\DotNetCore\\Apikey.cs",
+              "ToolTip": "E:\\Jan-2026 Projects\\DotNetCore\\DotNetCore\\Apikey.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T04:10:17.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IApplicationService.cs",
+              "DocumentMoniker": "E:\\Jan-2026 Projects\\SimpleSaasApplication\\webApi\\Repository\\IApplicationService.cs",
+              "ToolTip": "E:\\Jan-2026 Projects\\SimpleSaasApplication\\webApi\\Repository\\IApplicationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T05:08:54.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Views\\Home\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Login.cshtml",
+              "ToolTip": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Views\\Home\\Login.cshtml",
+              "RelativeToolTip": "Views\\Home\\Login.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAuwBQAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T13:46:38.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Views\\Apikeys\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Apikeys\\Index.cshtml",
+              "ToolTip": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Views\\Apikeys\\Index.cshtml",
+              "RelativeToolTip": "Views\\Apikeys\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-16T15:27:15.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "ApplicationDBContext.cs",
+              "DocumentMoniker": "C:\\Projects\\DotNetCore\\DotNetCore\\ApplicationDBContext.cs",
+              "ToolTip": "C:\\Projects\\DotNetCore\\DotNetCore\\ApplicationDBContext.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T13:47:00.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20260316135014_third.cs",
+              "DocumentMoniker": "C:\\Projects\\DotNetCore\\DotNetCore\\Migrations\\20260316135014_third.cs",
+              "ToolTip": "C:\\Projects\\DotNetCore\\DotNetCore\\Migrations\\20260316135014_third.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T13:50:15.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Views\\Application\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Application\\Index.cshtml",
+              "ToolTip": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Views\\Application\\Index.cshtml",
+              "RelativeToolTip": "Views\\Application\\Index.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T04:57:35.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Views\\Login\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Login\\Login.cshtml",
+              "ToolTip": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Views\\Login\\Login.cshtml",
+              "RelativeToolTip": "Views\\Login\\Login.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAuwBQAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T04:16:45.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ApplicationService.cs",
+              "DocumentMoniker": "E:\\Jan-2026 Projects\\SimpleSaasApplication\\webApi\\Services\\ApplicationService.cs",
+              "ToolTip": "E:\\Jan-2026 Projects\\SimpleSaasApplication\\webApi\\Services\\ApplicationService.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAmwB4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T05:08:25.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "E:\\Jan-2026 Projects\\SimpleSaasApplication\\webApi\\Controllers\\AuthController.cs",
+              "ToolTip": "E:\\Jan-2026 Projects\\SimpleSaasApplication\\webApi\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAAADgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T06:26:03.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IApplicationService.cs",
+              "DocumentMoniker": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Interfaces\\IApplicationService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IApplicationService.cs",
+              "ToolTip": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Interfaces\\IApplicationService.cs",
+              "RelativeToolTip": "Interfaces\\IApplicationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T07:44:41.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Application.cs",
+              "DocumentMoniker": "E:\\Jan-2026 Projects\\DotNetCore\\DotNetCore\\Application.cs",
+              "ToolTip": "E:\\Jan-2026 Projects\\DotNetCore\\DotNetCore\\Application.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T04:50:12.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Views\\Application\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Application\\Details.cshtml",
+              "ToolTip": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Views\\Application\\Details.cshtml",
+              "RelativeToolTip": "Views\\Application\\Details.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-16T04:41:42.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "E:\\Jan-2026 Projects\\DotNetCore\\DotNetCore\\ViewModel\\RegisterViewModel.cs",
+              "ToolTip": "E:\\Jan-2026 Projects\\DotNetCore\\DotNetCore\\ViewModel\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T14:49:54.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Jan-2026 Projects\\SimpleSaasApplication\\webApi\\Program.cs",
+              "ToolTip": "E:\\Jan-2026 Projects\\SimpleSaasApplication\\webApi\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAwwAsAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T07:57:14.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApplicationDBContext.cs",
+              "DocumentMoniker": "E:\\Jan-2026 Projects\\DotNetCore\\DotNetCore\\ApplicationDBContext.cs",
+              "ToolTip": "E:\\Jan-2026 Projects\\DotNetCore\\DotNetCore\\ApplicationDBContext.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAA8AAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T07:44:07.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAQwCMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T04:35:12.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Views\\Application\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Application\\Delete.cshtml",
+              "ToolTip": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Views\\Application\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Application\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T07:06:23.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LoginController.cs",
+              "ToolTip": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "Controllers\\LoginController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAuwCAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T06:26:03.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "E:\\Jan-2026 Projects\\DotNetCore\\DotNetCore\\ViewModel\\LoginViewModel.cs",
+              "ToolTip": "E:\\Jan-2026 Projects\\DotNetCore\\DotNetCore\\ViewModel\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T04:24:02.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "JwtServices.cs",
+              "DocumentMoniker": "E:\\Jan-2026 Projects\\SimpleSaasApplication\\webApi\\Services\\JwtServices.cs",
+              "ToolTip": "E:\\Jan-2026 Projects\\SimpleSaasApplication\\webApi\\Services\\JwtServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T08:48:01.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T11:37:50.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwBIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T09:42:56.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "webApi.csproj",
+              "DocumentMoniker": "E:\\Jan-2026 Projects\\SimpleSaasApplication\\webApi\\webApi.csproj",
+              "ToolTip": "E:\\Jan-2026 Projects\\SimpleSaasApplication\\webApi\\webApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-15T06:14:50.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "E:\\Jan-2026 Projects\\SimpleSaasApplication\\webApi\\Controllers\\UserController.cs",
+              "ToolTip": "E:\\Jan-2026 Projects\\SimpleSaasApplication\\webApi\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T08:55:50.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Views\\Application\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Application\\Create.cshtml",
+              "ToolTip": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Views\\Application\\Create.cshtml",
+              "RelativeToolTip": "Views\\Application\\Create.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T05:04:01.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "20260315045638_second.cs",
+              "DocumentMoniker": "E:\\Jan-2026 Projects\\DotNetCore\\DotNetCore\\Migrations\\20260315045638_second.cs",
+              "ToolTip": "E:\\Jan-2026 Projects\\DotNetCore\\DotNetCore\\Migrations\\20260315045638_second.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T04:56:38.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Jan-2026 Projects\\SimpleSaasApplication\\webApi\\appsettings.json",
+              "ToolTip": "E:\\Jan-2026 Projects\\SimpleSaasApplication\\webApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-12T10:58:38.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "_Header.cshtml",
+              "DocumentMoniker": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Views\\Shared\\_Header.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Header.cshtml",
+              "ToolTip": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Views\\Shared\\_Header.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Header.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T08:17:42.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "IJwtServices.cs",
+              "DocumentMoniker": "E:\\Jan-2026 Projects\\SimpleSaasApplication\\webApi\\Repository\\IJwtServices.cs",
+              "ToolTip": "E:\\Jan-2026 Projects\\SimpleSaasApplication\\webApi\\Repository\\IJwtServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T09:14:04.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Views\\Home\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Register.cshtml",
+              "ToolTip": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\Views\\Home\\Register.cshtml",
+              "RelativeToolTip": "Views\\Home\\Register.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T09:59:13.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Projects\\SimpleSaasApplication1\\SimpleSaasApplication\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-12T08:29:44.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "E:\\Jan-2026 Projects\\SimpleSaasApplication\\webApi\\WeatherForecast.cs",
+              "ToolTip": "E:\\Jan-2026 Projects\\SimpleSaasApplication\\webApi\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T09:14:49.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "20260312075341_first.cs",
+              "DocumentMoniker": "E:\\Jan-2026 Projects\\DotNetCore\\DotNetCore\\Migrations\\20260312075341_first.cs",
+              "ToolTip": "E:\\Jan-2026 Projects\\DotNetCore\\DotNetCore\\Migrations\\20260312075341_first.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T07:53:41.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "E:\\Jan-2026 Projects\\DotNetCore\\DotNetCore\\Class1.cs",
+              "ToolTip": "E:\\Jan-2026 Projects\\DotNetCore\\DotNetCore\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T07:43:35.684Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 298,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

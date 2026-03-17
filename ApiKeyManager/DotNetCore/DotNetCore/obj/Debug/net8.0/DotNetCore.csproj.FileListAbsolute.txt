@@ -1,0 +1,44 @@
+E:\Jan-2026 Projects\DotNetCore\DotNetCore\bin\Debug\net8.0\DotNetCore.deps.json
+E:\Jan-2026 Projects\DotNetCore\DotNetCore\bin\Debug\net8.0\DotNetCore.runtimeconfig.json
+E:\Jan-2026 Projects\DotNetCore\DotNetCore\bin\Debug\net8.0\DotNetCore.dll
+E:\Jan-2026 Projects\DotNetCore\DotNetCore\bin\Debug\net8.0\DotNetCore.pdb
+E:\Jan-2026 Projects\DotNetCore\DotNetCore\obj\Debug\net8.0\DotNetCore.csproj.AssemblyReference.cache
+E:\Jan-2026 Projects\DotNetCore\DotNetCore\obj\Debug\net8.0\DotNetCore.GeneratedMSBuildEditorConfig.editorconfig
+E:\Jan-2026 Projects\DotNetCore\DotNetCore\obj\Debug\net8.0\DotNetCore.AssemblyInfoInputs.cache
+E:\Jan-2026 Projects\DotNetCore\DotNetCore\obj\Debug\net8.0\DotNetCore.AssemblyInfo.cs
+E:\Jan-2026 Projects\DotNetCore\DotNetCore\obj\Debug\net8.0\DotNetCore.csproj.CoreCompileInputs.cache
+E:\Jan-2026 Projects\DotNetCore\DotNetCore\obj\Debug\net8.0\DotNetCore.dll
+E:\Jan-2026 Projects\DotNetCore\DotNetCore\obj\Debug\net8.0\refint\DotNetCore.dll
+E:\Jan-2026 Projects\DotNetCore\DotNetCore\obj\Debug\net8.0\DotNetCore.pdb
+E:\Jan-2026 Projects\DotNetCore\DotNetCore\obj\Debug\net8.0\DotNetCore.genruntimeconfig.cache
+E:\Jan-2026 Projects\DotNetCore\DotNetCore\obj\Debug\net8.0\ref\DotNetCore.dll
+C:\Projects\DotNetCore\DotNetCore\bin\Debug\net8.0\DotNetCore.deps.json
+C:\Projects\DotNetCore\DotNetCore\bin\Debug\net8.0\DotNetCore.runtimeconfig.json
+C:\Projects\DotNetCore\DotNetCore\bin\Debug\net8.0\DotNetCore.dll
+C:\Projects\DotNetCore\DotNetCore\bin\Debug\net8.0\DotNetCore.pdb
+C:\Projects\DotNetCore\DotNetCore\obj\Debug\net8.0\DotNetCore.csproj.AssemblyReference.cache
+C:\Projects\DotNetCore\DotNetCore\obj\Debug\net8.0\DotNetCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\DotNetCore\DotNetCore\obj\Debug\net8.0\DotNetCore.AssemblyInfoInputs.cache
+C:\Projects\DotNetCore\DotNetCore\obj\Debug\net8.0\DotNetCore.AssemblyInfo.cs
+C:\Projects\DotNetCore\DotNetCore\obj\Debug\net8.0\DotNetCore.csproj.CoreCompileInputs.cache
+C:\Projects\DotNetCore\DotNetCore\obj\Debug\net8.0\DotNetCore.sourcelink.json
+C:\Projects\DotNetCore\DotNetCore\obj\Debug\net8.0\DotNetCore.dll
+C:\Projects\DotNetCore\DotNetCore\obj\Debug\net8.0\refint\DotNetCore.dll
+C:\Projects\DotNetCore\DotNetCore\obj\Debug\net8.0\DotNetCore.pdb
+C:\Projects\DotNetCore\DotNetCore\obj\Debug\net8.0\DotNetCore.genruntimeconfig.cache
+C:\Projects\DotNetCore\DotNetCore\obj\Debug\net8.0\ref\DotNetCore.dll
+D:\Projects\DotNetCore\DotNetCore\bin\Debug\net8.0\DotNetCore.deps.json
+D:\Projects\DotNetCore\DotNetCore\bin\Debug\net8.0\DotNetCore.runtimeconfig.json
+D:\Projects\DotNetCore\DotNetCore\bin\Debug\net8.0\DotNetCore.dll
+D:\Projects\DotNetCore\DotNetCore\bin\Debug\net8.0\DotNetCore.pdb
+D:\Projects\DotNetCore\DotNetCore\obj\Debug\net8.0\DotNetCore.csproj.AssemblyReference.cache
+D:\Projects\DotNetCore\DotNetCore\obj\Debug\net8.0\DotNetCore.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\DotNetCore\DotNetCore\obj\Debug\net8.0\DotNetCore.AssemblyInfoInputs.cache
+D:\Projects\DotNetCore\DotNetCore\obj\Debug\net8.0\DotNetCore.AssemblyInfo.cs
+D:\Projects\DotNetCore\DotNetCore\obj\Debug\net8.0\DotNetCore.csproj.CoreCompileInputs.cache
+D:\Projects\DotNetCore\DotNetCore\obj\Debug\net8.0\DotNetCore.sourcelink.json
+D:\Projects\DotNetCore\DotNetCore\obj\Debug\net8.0\DotNetCore.dll
+D:\Projects\DotNetCore\DotNetCore\obj\Debug\net8.0\refint\DotNetCore.dll
+D:\Projects\DotNetCore\DotNetCore\obj\Debug\net8.0\DotNetCore.pdb
+D:\Projects\DotNetCore\DotNetCore\obj\Debug\net8.0\DotNetCore.genruntimeconfig.cache
+D:\Projects\DotNetCore\DotNetCore\obj\Debug\net8.0\ref\DotNetCore.dll

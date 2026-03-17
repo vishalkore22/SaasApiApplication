@@ -1,0 +1,59 @@
+﻿<h2>@Model.Name</h2>
+
+<p>@Model.Description</p>
+
+<form method="post" asp-action="GenerateKey">
+    <input type="hidden" name="appId" value="@Model.Id" />
+    <button type="submit">Generate API Key</button>
+</form>
+
+@if (TempData["NewKey"] != null)
+{
+    <div style="background:#ffeeba;padding:10px;margin-top:10px;">
+        <strong>Copy this key now. It will not be shown again.</strong>
+        <br />
+        @TempData["NewKey"]
+    </div>
+}
+
+<h3>API Keys</h3>
+
+<table>
+    <thead>
+        <tr>
+            <th>Prefix</th>
+            <th>Created</th>
+            <th>Status</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+
+    <tbody>
+
+        @foreach (var key in ViewBag.Keys)
+        {
+            <tr>
+                <td>@key.KeyPrefix</td>
+                <td>@key.CreatedAt</td>
+                <td>
+                    @(key.IsRevoked ? "Revoked" : "Active")
+                </td>
+
+                <td>
+
+                    @if (!key.IsRevoked)
+                    {
+                        <form method="post" asp-action="RevokeKey">
+                            <input type="hidden" name="keyId" value="@key.Id" />
+                            <input type="hidden" name="appId" value="@Model.Id" />
+                            <button type="submit">Revoke</button>
+                        </form>
+                    }
+
+                </td>
+
+            </tr>
+        }
+
+    </tbody>
+</table>

@@ -1,0 +1,428 @@
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\appsettings.Development.json
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\appsettings.json
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\webApi.staticwebassets.endpoints.json
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\webApi.exe
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\webApi.deps.json
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\webApi.runtimeconfig.json
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\webApi.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\webApi.pdb
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\Azure.Core.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\Azure.Identity.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\Humanizer.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\Microsoft.OpenApi.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\Mono.TextTemplating.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\System.CodeDom.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\System.Composition.Convention.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\System.Composition.Hosting.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\System.Composition.Runtime.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\System.Composition.TypedParts.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\System.Drawing.Common.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\System.Memory.Data.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\System.Runtime.Caching.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\System.Security.Permissions.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\System.Windows.Extensions.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\DotNetCore.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\bin\Debug\net8.0\DotNetCore.pdb
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\obj\Debug\net8.0\webApi.csproj.AssemblyReference.cache
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\obj\Debug\net8.0\webApi.GeneratedMSBuildEditorConfig.editorconfig
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\obj\Debug\net8.0\webApi.AssemblyInfoInputs.cache
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\obj\Debug\net8.0\webApi.AssemblyInfo.cs
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\obj\Debug\net8.0\webApi.csproj.CoreCompileInputs.cache
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\obj\Debug\net8.0\webApi.MvcApplicationPartsAssemblyInfo.cs
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\obj\Debug\net8.0\webApi.MvcApplicationPartsAssemblyInfo.cache
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\obj\Debug\net8.0\scopedcss\bundle\webApi.styles.css
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\obj\Debug\net8.0\staticwebassets.build.json
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\obj\Debug\net8.0\staticwebassets.development.json
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\obj\Debug\net8.0\webApi.csproj.Up2Date
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\obj\Debug\net8.0\webApi.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\obj\Debug\net8.0\refint\webApi.dll
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\obj\Debug\net8.0\webApi.pdb
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\obj\Debug\net8.0\webApi.genruntimeconfig.cache
+E:\Jan-2026 Projects\SimpleSaasApplication\webApi\obj\Debug\net8.0\ref\webApi.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\appsettings.Development.json
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\appsettings.json
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\webApi.staticwebassets.endpoints.json
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\webApi.exe
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\webApi.deps.json
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\webApi.runtimeconfig.json
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\webApi.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\webApi.pdb
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Azure.Core.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Azure.Identity.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Humanizer.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\System.CodeDom.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\DotNetCore.dll
+C:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\DotNetCore.pdb
+C:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\webApi.csproj.AssemblyReference.cache
+C:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\webApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\webApi.AssemblyInfoInputs.cache
+C:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\webApi.AssemblyInfo.cs
+C:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\webApi.csproj.CoreCompileInputs.cache
+C:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\webApi.MvcApplicationPartsAssemblyInfo.cs
+C:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\webApi.MvcApplicationPartsAssemblyInfo.cache
+C:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\webApi.sourcelink.json
+C:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\scopedcss\bundle\webApi.styles.css
+C:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\staticwebassets.build.json
+C:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\staticwebassets.development.json
+C:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\webApi.csproj.Up2Date
+C:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\webApi.dll
+C:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\refint\webApi.dll
+C:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\webApi.pdb
+C:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\webApi.genruntimeconfig.cache
+C:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\ref\webApi.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\appsettings.Development.json
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\appsettings.json
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\webApi.staticwebassets.endpoints.json
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\webApi.exe
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\webApi.deps.json
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\webApi.runtimeconfig.json
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\webApi.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\webApi.pdb
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Azure.Core.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Azure.Identity.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Humanizer.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\System.CodeDom.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\DotNetCore.dll
+D:\Projects\SimpleSaasApplication1\webApi\bin\Debug\net8.0\DotNetCore.pdb
+D:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\webApi.csproj.AssemblyReference.cache
+D:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\webApi.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\webApi.AssemblyInfoInputs.cache
+D:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\webApi.AssemblyInfo.cs
+D:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\webApi.csproj.CoreCompileInputs.cache
+D:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\webApi.MvcApplicationPartsAssemblyInfo.cs
+D:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\webApi.MvcApplicationPartsAssemblyInfo.cache
+D:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\webApi.sourcelink.json
+D:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\scopedcss\bundle\webApi.styles.css
+D:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\staticwebassets.build.json
+D:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\staticwebassets.development.json
+D:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\webApi.csproj.Up2Date
+D:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\webApi.dll
+D:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\refint\webApi.dll
+D:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\webApi.pdb
+D:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\webApi.genruntimeconfig.cache
+D:\Projects\SimpleSaasApplication1\webApi\obj\Debug\net8.0\ref\webApi.dll
